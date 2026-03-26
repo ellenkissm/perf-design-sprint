@@ -92,7 +92,7 @@ export default function TransactionsPage() {
                 <div>
                   <h3 className="text-xl font-semibold text-white">No travel transactions found</h3>
                   <p className="text-muted-foreground mt-2">
-                    You haven't made any travel purchases yet. Start planning your next adventure!
+                    You have not made any travel purchases yet. Start planning your next adventure!
                   </p>
                 </div>
                 <Button 
